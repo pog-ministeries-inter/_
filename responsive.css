@@ -1,0 +1,30 @@
+/* New message form */
+.msg { display: grid; gap: 12px; width: min(100% - 32px, 500px); margin: 24px auto; color: #fff; }
+.msg input, .msg textarea, .msg button { box-sizing: border-box; width: 100%; min-height: 44px; padding: 12px; font: inherit; font-size: 16px; border-radius: 8px; border: 1px solid #888; }
+.msg button { background: #e8b84b; color: #000; font-weight: bold; cursor: pointer; }
+
+/* Fluid sizing: clamp(smallest, grows with the screen, original size).
+   At 1280px and wider these equal the original design. No jumps in between. */
+.top-container { margin-bottom: clamp(28px, 5.47vw, 70px); }
+.navbar-container { width: max(15%, 92px); flex-shrink: 0; height: clamp(130px, 19.6vw, 250px); }
+.ministry-brand { min-width: 0; }
+#ministry-name { min-width: 0; font-size: clamp(16px, 3.13vw, 40px); margin-right: clamp(6px, 1.57vw, 20px); }
+#international { font-size: clamp(15px, 3.91vw, 50px); }
+.logo { width: clamp(72px, 15.63vw, 200px); min-width: 0; height: auto; aspect-ratio: 1; flex-shrink: 0; margin-top: clamp(12px, 2.35vw, 30px); margin-bottom: clamp(12px, 2.35vw, 30px); }
+.topic-background { box-sizing: content-box; width: min(90%, max(57%, 500px)); min-width: 0; height: clamp(150px, 23.44vw, 300px); margin: 0 auto clamp(30px, 5.47vw, 70px); font-size: clamp(34px, 7.82vw, 100px); text-align: center; }
+.backgrounds { width: min(90%, max(57%, 500px)); min-width: 0; }
+.topic { font-size: clamp(21px, 3.9vw, 50px); }
+.paragraphs { font-size: clamp(16px, 2.35vw, 30px); overflow-wrap: anywhere; }
+iframe { width: min(672px, 100% - 34px); min-width: 0; height: auto; aspect-ratio: 16 / 9; margin: clamp(36px, 7.82vw, 100px) auto; }
+#top-video-frame { margin-top: clamp(36px, 7.82vw, 100px); }
+footer { margin-top: clamp(30px, 5.47vw, 70px); }
+.social-media { min-width: 0; }
+.social-media-template { width: clamp(51px, 9.38vw, 120px); margin: 10px clamp(6px, 8vw - 38px, 5%); }
+.social-media-templates { width: 100%; height: auto; aspect-ratio: 1; background-size: cover; transition: transform .2s; }
+.social-media-templates:hover { width: 100%; height: auto; transform: scale(1.25); }
+.click-here { font-size: clamp(11px, 1.25vw, 16px); white-space: nowrap; }
+.contact-us-statement { font-size: clamp(19px, 2.35vw, 30px); }
+.visit-statement, .contact-number, .address { font-size: clamp(16px, 1.96vw, 25px); }
+
+/* Phone only: keep the menu words inside the menu. Same position and design. */
+@media (max-width: 700px) { .menu-display.open { width: 210px; background-color: rgba(0,0,0,0.85); } .navigation-bar-topic { font-size: 22px; } }

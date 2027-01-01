@@ -4,23 +4,23 @@ const prophecy = document.getElementById("prophecy")
 const mirracles = document.getElementById("mirracles")
 const events = document.getElementById("events")
 
-teaching.addEventListener("click", function() {
+teaching?.addEventListener("click", function() {
     window.location.href = "pog_teaching.html"
 })
 
-prayer.addEventListener("click", function() {
+prayer?.addEventListener("click", function() {
     window.location.href = "pog_prayer.html"
 })
 
-prophecy.addEventListener("click", function() {
+prophecy?.addEventListener("click", function() {
     window.location.href = "pog_prophecy.html"
 })
 
-mirracles.addEventListener("click", function() {
+mirracles?.addEventListener("click", function() {
     window.location.href = "pog_mirracles_and_healing.html"
 })
 
-events.addEventListener("click", function() {
+events?.addEventListener("click", function() {
     window.location.href = "pog_events.html"
 })
 

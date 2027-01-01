@@ -1,9 +1,12 @@
 <!DOCTYPE html>
 <html lang="en">
     <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
         <link rel="stylesheet" href="vision_and_addresses.css">
         <link rel="stylesheet" href="design_for_all_pages.css">
         <link rel="stylesheet" href="design_for_navbar.css">
+        <link rel="stylesheet" href="responsive.css?v=5">
     </head>
     <body class="contact-us-page">
         </div>
@@ -32,6 +35,17 @@
             <h1 class="topic">To follow us on social media</h1>
             <p class="paragraphs">click on any of the icons/pictures on the bottom of the website below</p>
         </div>
+        <form class="msg" action="https://formsubmit.co/kalalamike068@gmail.com" method="POST">
+            <h2>Send us a message</h2>
+            <input type="text" name="name" placeholder="Your name" aria-label="Your name" required>
+            <input type="email" name="email" placeholder="Your email" aria-label="Your email" required>
+            <textarea name="message" rows="5" placeholder="Your message" aria-label="Your message" maxlength="2000" required></textarea>
+            <input type="text" name="_honey" style="display:none">
+            <input type="hidden" name="_subject" value="New message from the website">
+            <input type="hidden" name="_autoresponse" value="Thank you for contacting Power of God Ministries. We have received your message and will reply by email.">
+            <button type="submit">Send message</button>
+            <small>Messages are delivered by email through FormSubmit.</small>
+        </form>
         <div class="menu-display">
             <button id="about" class="navigation-bar-topic">Vision</button>
             <button id="home" class="navigation-bar-topic">Home Page</button>
@@ -43,8 +57,8 @@
             <button id="mirracles-navbar" class="navigation-bar-topic">Mirracles</button>
             <button id="events-navbar" class="navigation-bar-topic">Events</button>
         </div>
-        <script src="pog_code_for_pages.js"></script>
-        <script src="pog_code_for_navbar.js"></script>
+        <script src="pog_code_for_pages.js?v=5"></script>
+        <script src="pog_code_for_navbar.js?v=6"></script>
     </body>
     <footer>
         <h2 id="follow-text">Follow us on</h2>
